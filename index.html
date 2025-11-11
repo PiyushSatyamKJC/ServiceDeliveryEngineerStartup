@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Startup</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+
+    <!-- Note that the below Bootstrap file is a specific version. If you grab the most
+    current from Bootstrap website, you will see the button grow transition being a lot faster
+    than in my video.  Use whichever style sheet you like best! -->
+    <!-- Bootstrap CSS from a CDN. This way you don't have to include the bootstrap file yourself -->
+    <!-- CSS only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">    
+
+    <!-- My own stylesheet -->
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <!-- create a div of class "container" & add bootstrap class "d-flex","align-items-center","h-100" and wrap h1,hr & button -->
+    <div class="container d-flex align-items-center h-100">
+      <!-- create a div of class "row" and wrap h1,hr & button -->
+      <div class="row">
+        <!-- create a header element & wrap h1  -->
+        <!-- use bootstrap class "text-center" & "col-12" for header element -->
+        <header class ="text-center col-12">
+          <!-- use bootstrap class "text-uppercase" to make it capital for h1 element -->
+          <h1 class="text-uppercase"><strong>The biggest startup event of the year</strong></h1>
+        </header>
+        <!-- create a div with class "buffer" & "col-12" -->
+        <div class="buffer col-12"></div>
+        <!-- create a section element with class "text-center" & "col-12" & wrap hr,button -->
+        <section class="text-center col-12">
+          <!-- add a horizontal line with self-closing hr tag -->
+          <hr>
+          <!-- use bootstrap class"btn btn-primary" & our own class "btn-xl"  for button -->
+          <!-- create a anchor tag for landing page -->
+          <a href="https://mailchi.mp/9cc03d875cd1/support">
+            <button class="btn btn-primary btn-xl">Find out more</button>
+          </a>  
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
